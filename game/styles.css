@@ -1,5 +1,37 @@
-  html,body{margin:0;padding:0;background:#04060F;height:100%;overflow:hidden;font-family:Verdana,Arial,sans-serif;}
-  #wrap{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#04060F;}
-  canvas{width:min(100vw,177.78vh);height:min(100vh,56.25vw);display:block;background:#070B1A;image-rendering:auto;}
-  #st{position:fixed;left:8px;bottom:8px;z-index:9;background:rgba(0,0,0,.75);color:#5EEAD4;
-    font:13px monospace;padding:8px 10px;border:1px solid #5EEAD4;border-radius:6px;max-width:640px;display:none;white-space:pre-wrap;}
+/* STARDUST VOYAGE - styles.css (page chrome only; the game draws itself). */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #070b1a;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  color: #dce6ff;
+}
+
+canvas {
+  display: block;
+  width: min(960px, 96vw);
+  height: auto;
+  background: #070b1a;
+  border: 1px solid #1e2a4a;
+  border-radius: 6px;
+  cursor: crosshair;
+}
+
+p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #8fa3c8;
+  text-align: center;
+}
