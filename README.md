@@ -1,8 +1,8 @@
 # 星尘远航 · STARDUST VOYAGE
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun)
-[![offline](https://img.shields.io/badge/offline-zero%20requests-green)](https://make.fun)
-[![canvas](https://img.shields.io/badge/canvas-960%C3%97540-orange)](https://make.fun)
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/bailey3039/stardust-voyage-dec4/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/bailey3039/stardust-voyage-dec4/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
 
 A single-player space exploration game for the make.fun bounty
 "Make the best space exploration game". Fly the FAINTLIGHT system,
