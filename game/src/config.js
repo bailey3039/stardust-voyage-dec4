@@ -29,23 +29,28 @@ export const COLORS = {
 };
 
 export const TUNING = {
-  thrustAccel: 260,      // px/s^2 while W is held
+  thrustAccel: 260,      // px/s^2 while W is held (scaled by ship.speed)
   dragPerSec: 0.12,      // gentle velocity damping, keeps drift feeling light
   brakePerSec: 1.6,      // S / Down brake
-  maxSpeed: 340,         // px/s
-  fuelBurnPerSec: 2.4,   // while thrusting
+  maxSpeed: 340,         // px/s (scaled by ship.speed)
+  fuelBurnPerSec: 3.0,   // while thrusting, INNER rate; rings multiply it
   oxygenBasePerSec: 0.30,
   oxygenFarPerSec: 0.25, // extra drain, scaled by distance from HOME
   oxygenFarDist: 2500,
-  scanRange: 1000,       // scan ring max radius (px)
+  scanRange: 1000,       // scan ring max radius, ALBATROSS rate (scaled by ship.scan/120)
   scanShowSec: 5,        // how long the signal bar stays up
   landDist: 26,          // extra px beyond a planet's radius to land
   landMaxSpeed: 95,      // must be this slow to land
   landFreezeSec: 1.2,    // ship parks briefly after landing
-  cargoMax: 8,
-  rescueFuel: 50,        // fuel after a drift rescue
-  lowFuelWarn: 20,       // fuel % that turns the gauge red
+  rescueFuelFrac: 0.5,   // fuel after a drift rescue, fraction of ship max
+  rescueReliefSec: 10,   // after a rescue, fuel burn halves this long (invisible hand)
+  lowFuelFrac: 0.25,     // fuel below this fraction of max: red gauge + J prompt
+  jettisonFuelPerCargo: 5, // emergency rate: 1 cargo jettisoned = 5 fuel (a bad deal on purpose)
+  jettisonMinCargo: 2,   // need at least this much cargo to jettison
 };
+// Ring multipliers live in sectors.js (SECTORS): fuel/oxygen burn scale
+// by ring (INNER x1.0, MID x1.5/x1.3, OUTER x2.0/x1.8). Cargo, fuel and
+// oxygen maxima are per-ship now (ships.js); TUNING holds no cargoMax.
 
 // Planets, near layer first. `clue` marks which landing hands out a relic
 // clue; `fuel` is what a landing refuels; `ore` gives one cargo of rare ore.
